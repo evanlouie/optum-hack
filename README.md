@@ -1,0 +1,9 @@
+# Quickstart
+
+```sh
+uv sync
+export OPENAI_API_KEY=...
+export OPENAI_BASE_URL=...
+export OPENAI_MODEL=...
+uv run main.py
+```
